@@ -13,11 +13,11 @@ An end-to-end executive analytics dashboard built in **Google Sheets** to track 
 ## Dashboard Preview
 
 ### Revenue Trajectory, Categories & Top Products
-![Dashboard Overview Top](dashboard-top.png)<img width="3348" height="1835" alt="3FF2EB31-A5D6-4D3D-AA06-87250747EB53_1_201_a" src="https://github.com/user-attachments/assets/d856c635-d46f-4166-a092-93bf27aa7d5b" />
+<img width="3348" height="1835" alt="3FF2EB31-A5D6-4D3D-AA06-87250747EB53_1_201_a" src="https://github.com/user-attachments/assets/d856c635-d46f-4166-a092-93bf27aa7d5b" />
 
 
 ### Order Health, Payments, Fulfillment & Geography
-![Dashboard Overview Bottom](dashboard-bottom.png)<img width="3360" height="1835" alt="AE2DFC75-DE14-4CC0-9016-62C4462432EA_1_201_a" src="https://github.com/user-attachments/assets/005c6e68-87d2-44cb-9262-9211744a70f4" />
+<img width="3360" height="1835" alt="AE2DFC75-DE14-4CC0-9016-62C4462432EA_1_201_a" src="https://github.com/user-attachments/assets/005c6e68-87d2-44cb-9262-9211744a70f4" />
 
 
 ## Workbook Structure
